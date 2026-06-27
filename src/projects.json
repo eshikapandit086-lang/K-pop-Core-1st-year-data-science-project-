@@ -1,0 +1,315 @@
+[
+  {
+    "id": "day1",
+    "title": "Advanced Excel Engineering",
+    "subtitle": "K-pop Streaming Analytics & Data Pipeline",
+    "description": "Transformed a raw Spotify and YouTube K-pop dataset into a structured analytical workbook through data cleaning, auditing, pivot tables, and visualization. The project focused on uncovering artist engagement patterns and preparing reliable data for deeper analysis.",
+    "skills": ["Excel", "Pivot Tables", "Data Cleaning", "Data Analysis", "Visualization"],
+    "technologies": ["Microsoft Excel", "DATA_AUDIT sheet", "Freeze Panes", "Pivot Charts", "K-pop Dataset"],
+    "thumbnail": "spotify_excel_analytics",
+    "accentColor": "from-emerald-500/20 to-teal-500/10",
+    "glowColor": "#10b981",
+    "projectUrl": "#",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "section": "Overview & Setup",
+        "title": "DAY 1 FINAL INTEGRATED REPORT",
+        "subtitle": "Advanced Excel Engineering on Spotify + YouTube K-pop Dataset",
+        "text": "This final integrated report combines all Day 1 steps, why each was done, and the insights obtained. The foundational goal was to turn unorganized spreadsheet rows into highly reliable analytical outputs using advanced Excel techniques.",
+        "steps": [
+          "Opened raw CSV and converted to XLSX to create a stable, formula-supporting workbook.",
+          "Applied Freeze Panes and Filters for easier navigation and manual inspection across 160 rows.",
+          "Created a dedicated DATA_AUDIT sheet to document all observations and record cleaning protocols."
+        ],
+        "visualTitle": "Core Pipeline Setup",
+        "stats": [
+          {"label": "Record Count", "value": "160 Rows"},
+          {"label": "Columns Audited", "value": "12 Fields"},
+          {"label": "Platform Scope", "value": "Spotify + YT"}
+        ]
+      },
+      {
+        "pageNumber": 2,
+        "section": "Data Quality & Cleansing",
+        "title": "DATA HYGIENE & AUDITING FLOW",
+        "subtitle": "Handling Outliers, Nulls, and Metadata Consistency",
+        "text": "Before running any aggregations, a meticulous cleaning sweep was executed. We removed irrelevant metadata columns to keep only analytical variables, and cleaned blank official_video entries to improve metadata reliability. Nulls and zeros were manually inspected to validate structural completeness and numerical integrity.",
+        "steps": [
+          "Removed irrelevant metadata columns to keep focus purely on analytical variables.",
+          "Cleaned blank official_video entries to improve categorical reliability.",
+          "Sorted numeric metrics to detect extreme outliers and analyze distribution skewness."
+        ],
+        "stats": [
+          {"label": "Null Entries Cleaned", "value": "100%"},
+          {"label": "Irrelevant Columns Removed", "value": "4 Columns"},
+          {"label": "Outliers Addressed", "value": "Validated"}
+        ]
+      },
+      {
+        "pageNumber": 3,
+        "section": "Aggregation & Pivot Tables",
+        "title": "ARTIST-WISE PIVOT TABLES",
+        "subtitle": "Evaluating Count of Track, Average Views, and Average Likes",
+        "text": "Built an artist-wise pivot table and chart specifically focused on K-pop artists for domain-specific comparison. The pivot chart revealed that BLACKPINK ranked highest in average views, with BTS coming in second, demonstrating concentrated fandom-driven digital dominance.",
+        "tableData": {
+          "headers": ["K-pop Artist", "Count of Track", "Average Views", "Average Likes"],
+          "rows": [
+            ["BLACKPINK", "10", "939,296,198.9", "132,302,50.5"],
+            ["BTS", "10", "560,786,700.2", "139,403,80.8"],
+            ["TWICE", "10", "315,379,252.4", "43,345,86.95"],
+            ["NCT 127", "10", "288,420,43.9", "6,172,08.2"],
+            ["EXO", "10", "264,579,977.0", "18,942,93.3"]
+          ]
+        },
+        "conclusion": "Conclusion: Day 1 Advanced Excel successfully transformed a raw Kaggle music dataset into a cleaned, audited, and K-pop focused analytical spreadsheet ready for deeper data engineering modules.",
+        "stats": [
+          {"label": "Top Avg Views", "value": "BLACKPINK"},
+          {"label": "Top Avg Likes", "value": "BTS"},
+          {"label": "Artists Analyzed", "value": "16 Groups"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day2",
+    "title": "Python Data Analysis",
+    "subtitle": "Pandas Data Engineering & Feature Engineering",
+    "description": "Built an end-to-end Python analytics workflow using Pandas to clean, transform, visualize, and engineer an Asian Pop dataset. The project explored artist performance, audience behaviour, streaming trends, and feature engineering through statistical analysis.",
+    "skills": ["Python", "Pandas", "NumPy", "Matplotlib", "Feature Engineering", "Data Analysis"],
+    "technologies": ["Python 3", "Pandas", "NumPy", "Matplotlib", "Jupyter Notebook"],
+    "thumbnail": "python_pandas_engineering",
+    "accentColor": "from-sky-500/20 to-indigo-500/10",
+    "glowColor": "#0ea5e9",
+    "projectUrl": "#",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "section": "Environment Setup",
+        "title": "STEP 1 & 2: RECRUITING LIBRARIES & DATA LOADING",
+        "subtitle": "Initializing the Python Analytical Environment",
+        "text": "This step was performed to initialize the Python analytical environment required for data engineering and visualization tasks. The dataset was imported into Python so that analytical operations could be performed on structured tabular data.",
+        "code": "import pandas as pd\nimport numpy as np\nimport matplotlib.pyplot as plt\n\n# Loading the Asian Pop Music Analytics Dataset\ndf = pd.read_csv('/content/asian_pop_music_analytics_dataset.csv')\nprint(df.head())",
+        "stats": [
+          {"label": "Libraries", "value": "Pandas, NumPy, Matplotlib"},
+          {"label": "Function", "value": "read_csv(), head()"},
+          {"label": "Outcome", "value": "Workspace Ready"}
+        ]
+      },
+      {
+        "pageNumber": 2,
+        "section": "Dataset Profiling",
+        "title": "STEP 3 & 4: STRUCTURAL PROFILE & NULL DETECTION",
+        "subtitle": "Understanding Data Structures and Integrity Check",
+        "text": "This step was used to understand the dataset structure before analysis. We checked the number of rows and columns, verified datatypes, non-null counts, and ran null checks. The dataset was confirmed to contain both categorical and numerical features suitable for analytical processing, with negligible nulls.",
+        "code": "# Profiling and Null Checks\nprint(df.info())\nprint(df.describe())\nprint(df.isnull().sum())",
+        "stats": [
+          {"label": "Row Count", "value": "250 Records"},
+          {"label": "Data Columns", "value": "8 Features"},
+          {"label": "Missing Values", "value": "0 (Clean)"}
+        ]
+      },
+      {
+        "pageNumber": 3,
+        "section": "Feature Engineering",
+        "title": "STEP 5 & 6: CORE FEATURE ENGINEERING",
+        "subtitle": "Creating the Digital Engagement Metric",
+        "text": "The original dataset contained separate popularity indicators such as Monthly Streams and YouTube Views. A combined metric was required to represent overall digital engagement. Formula: engagement_score = Monthly_Streams + YouTube_Views. A unified digital engagement metric was generated for artist ranking and comparative analysis.",
+        "code": "# Core Feature Engineering\ndf['engagement_score'] = df['Monthly_Streams'] + df['YouTube_Views']\n\n# Sorting to find top performers\ntop_artists = df.sort_values('engagement_score', ascending=False)\nprint(top_artists[['Artist', 'Country', 'Genre', 'engagement_score']].head(5))",
+        "stats": [
+          {"label": "New Feature", "value": "engagement_score"},
+          {"label": "Top Leader", "value": "Jackson Wang"},
+          {"label": "Top Fandom", "value": "King & Prince"}
+        ]
+      },
+      {
+        "pageNumber": 4,
+        "section": "Aggregation Analysis",
+        "title": "STEP 7 - 10: COUNTRY & GENRE-LEVEL ANALYSIS",
+        "subtitle": "Exploring Differences in Regional Powerhouses",
+        "text": "Grouped dataset by Country and Genre to compare average engagement scores. The analysis revealed differences in digital influence across national music industries. K-pop showed the highest overall engagement, followed by C-pop and J-pop. South Korea holds the strongest average national music market engagement score.",
+        "tableData": {
+          "headers": ["Dimension", "Top Grouping", "Avg Engagement Score", "Fandom Focus"],
+          "rows": [
+            ["Country", "South Korea", "3.139550e+08", "K-pop Dominance"],
+            ["Country", "China", "3.088364e+08", "C-pop Rise"],
+            ["Country", "Japan", "3.031048e+08", "J-pop Legacy"],
+            ["Genre", "K-pop", "3.139550e+08", "Global Reach"],
+            ["Genre", "C-pop", "3.088364e+08", "High Volume"]
+          ]
+        },
+        "stats": [
+          {"label": "K-pop Average", "value": "3.14e8"},
+          {"label": "C-pop Average", "value": "3.09e8"},
+          {"label": "J-pop Average", "value": "3.03e8"}
+        ]
+      },
+      {
+        "pageNumber": 5,
+        "section": "Temporal Trends & Scatter Plot",
+        "title": "STEP 11 - 17: PLATFORM, TEMPORAL & OUTLIER PROFILE",
+        "subtitle": "Streams vs Fandom Score & Yearly Growth Trajectory",
+        "text": "We analyzed platform effectiveness (Spotify leading average streams, then Apple Music and YouTube) and mapped yearly engagement trends. A scatter plot of Monthly Streams versus Fandom Score revealed clear clusters of high loyalty and extreme outliers, pinpointing artists with exceptionally loyal followers.",
+        "code": "# Grouping by platform\nplatform_perf = df.groupby('Platform')['engagement_score'].mean().sort_values(ascending=False)\nprint(platform_perf)\n\n# Exporting the finished dataset\ndf.to_csv('Day2_Processed_AsianPop_Dataset.csv', index=False)",
+        "conclusion": "Final Conclusion: The Day 2 workflow successfully transformed a raw Asian Pop dataset into a structured, feature-engineered analytical output ready for machine-ready visualization pipelines.",
+        "stats": [
+          {"label": "Top Platform", "value": "Spotify"},
+          {"label": "Peak Year", "value": "2018 & 2021"},
+          {"label": "File Exported", "value": "Day2_Processed_...csv"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day3",
+    "title": "Graph Theory",
+    "subtitle": "Network Modeling & Mathematical Relationships",
+    "description": "Applied Graph Theory concepts using Python to model relationships through nodes and edges. Combined mathematical reasoning with network visualization to understand connectivity, graph structures, and analytical interpretation.",
+    "skills": ["Python", "NetworkX", "Graph Theory", "Mathematics", "Visualization"],
+    "technologies": ["Python 3", "NetworkX", "Matplotlib", "Google Colab", "Graph Layouts"],
+    "thumbnail": "graph_theory_network",
+    "accentColor": "from-purple-500/20 to-pink-500/10",
+    "glowColor": "#a855f7",
+    "projectUrl": "https://colab.research.google.com/drive/1qG-7QX-ZKWtlEOtxwr4Rts4VJs2FuZk4?usp=sharing",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "section": "Mathematical Framework",
+        "title": "STEP 1 - 3: GRAPH REPRESENTATIONS IN PYTHON",
+        "subtitle": "Modeling Relationships with Nodes and Edges",
+        "text": "Graph Theory models connections through nodes (entities) and edges (relationships). This project imported NetworkX and Matplotlib to automate complex mathematical structural tasks, positioning nodes as the foundation of relationship modeling.",
+        "code": "import networkx as nx\nimport matplotlib.pyplot as plt\n\n# Initializing an empty graph object\nG = nx.Graph()\n\n# Adding Nodes\nG.add_node('Artist_A')\nG.add_nodes_from(['Artist_B', 'Agency_X', 'Brand_Y'])\n\n# Adding Edges representing relationships\nG.add_edge('Artist_A', 'Agency_X')\nG.add_edge('Artist_B', 'Agency_X')\nG.add_edge('Artist_A', 'Brand_Y')",
+        "stats": [
+          {"label": "Framework", "value": "NetworkX"},
+          {"label": "Node Concept", "value": "Entity representation"},
+          {"label": "Edge Concept", "value": "Relational link"}
+        ]
+      },
+      {
+        "pageNumber": 2,
+        "section": "Graph Visualization",
+        "title": "STEP 4 - 7: GRAPH LAYOUTS & CUSTOMIZATION",
+        "subtitle": "Improving Network Legibility Through Aesthetics",
+        "text": "Using graph layouts like circular, random, or spring-directed layouts helps position nodes systematically for better readability. Aesthetics such as node colors, varying sizes by degree, and customized edges clarify connectivity structures and prevent overlapping nodes.",
+        "code": "# Applying circular and spring layout algorithms\npos_circular = nx.circular_layout(G)\npos_spring = nx.spring_layout(G)\n\n# Customizing Node Appearance\nnx.draw(G, pos_spring, with_labels=True, \n        node_color='indigo', node_size=800, \n        font_color='white', font_size=10)",
+        "stats": [
+          {"label": "Layout Algorithms", "value": "Spring, Circular"},
+          {"label": "Draw Eng.", "value": "Matplotlib"},
+          {"label": "Node Accent", "value": "Degree Centrality"}
+        ]
+      },
+      {
+        "pageNumber": 3,
+        "section": "Interpretation",
+        "title": "STEP 8 & 9: STRUCTURAL ANALYSIS & INTERPRETATION",
+        "subtitle": "Mathematical Conclusions from Connected Systems",
+        "text": "Network analysis uncovers hidden structures, central hubs, and cohesive clusters. Connecting graph concepts back to mathematical reasoning allows us to formulate rigorous conclusions about real-world network structures and relational connectivity.",
+        "conclusion": "Conclusion: This project successfully demonstrated how Graph Theory concepts can be modeled practically using Python. It strengthened network analytics, Python programming, and visual storytelling of structured relational datasets.",
+        "stats": [
+          {"label": "Analysis Target", "//": "Central Hubs"},
+          {"label": "Insight", "value": "Reveals clusters"},
+          {"label": "Colab Access", "value": "Public Sandbox Live"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day4",
+    "title": "SQL Social Media Analytics",
+    "subtitle": "Relational Querying & Audience Intelligence",
+    "description": "Analysed a real-world K-pop Instagram dataset using SQL to extract insights through filtering, aggregation, ranking, and statistical analysis. The project explored audience behaviour, company influence, and digital engagement.",
+    "skills": ["SQL", "SQLite", "Data Analysis", "Database Concepts", "Aggregation"],
+    "technologies": ["SQL", "SQLite Online", "Aggregations", "Conditional Filters", "Analytical Queries"],
+    "thumbnail": "sql_social_media",
+    "accentColor": "from-fuchsia-500/20 to-violet-500/10",
+    "glowColor": "#d946ef",
+    "projectUrl": "https://sqliteonline.com/",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "section": "Relational Profiling",
+        "title": "STEP 1 - 3: RELATIONAL DATA PROFILING",
+        "subtitle": "Inspecting Attributes and Instagram Follower Rankings",
+        "text": "To inspect K-pop idol Instagram follower records, SQLite was utilized. SELECT statements and sorting identified top-tier idols. A highly concentrated distribution of popularity was observed, with standard idols holding average followings and a tiny elite commanding tens of millions of followers.",
+        "code": "-- Step 1: Preview the full schema and tables\nSELECT * FROM kpop_idol_followers LIMIT 5;\n\n-- Step 2: Ranking top followed idols\nSELECT k_stage_name, followers \nFROM kpop_idol_followers \nORDER BY followers DESC \nLIMIT 5;",
+        "tableData": {
+          "headers": ["Stage Name", "Followers", "Gender", "Company"],
+          "rows": [
+            ["리사 (Lisa)", "93,337,766", "Girl", "YG Entertainment"],
+            ["제니 (Jennie)", "78,527,157", "Girl", "YG Entertainment"],
+            ["지수 (Jisoo)", "72,397,050", "Girl", "YG Entertainment"],
+            ["뷔 (V)", "58,541,265", "Boy", "Big Hit Entertainment"],
+            ["지민 (Jimin)", "49,385,614", "Boy", "Big Hit Entertainment"]
+          ]
+        },
+        "stats": [
+          {"label": "Top Follower Max", "value": "93.3 Million"},
+          {"label": "Dataset Count", "value": "406 Idols"},
+          {"label": "Primary Focus", "value": "Audience Reach"}
+        ]
+      },
+      {
+        "pageNumber": 2,
+        "section": "Corporate Aggregation",
+        "title": "STEP 4 - 8: CORPORATE STREAMING & AUDIENCE REACH",
+        "subtitle": "SQL GROUP BY Aggregations to Analyze Agency Powerhouse Influences",
+        "text": "Using SUM() and AVG() aggregate functions grouped by entertainment companies revealed corporate influence metrics. Major agencies (SM, Big Hit, YG, JYP) command massive total followings, proving that company-wide cross-promotion significantly amplifies individual idol popularity profiles.",
+        "code": "-- Company-wise total followers calculation\nSELECT company, SUM(followers) AS total_followers \nFROM kpop_idol_followers \nGROUP BY company \nORDER BY total_followers DESC;\n\n-- Average follower count per company\nSELECT company, AVG(followers) AS avg_followers \nFROM kpop_idol_followers \nGROUP BY company \nORDER BY avg_followers DESC;",
+        "tableData": {
+          "headers": ["Entertainment Company", "Total Followers", "Idol Count", "Avg Followers"],
+          "rows": [
+            ["SM Entertainment", "369,275,073", "39", "9,468,591"],
+            ["Big Hit Entertainment", "256,683,172", "6", "42,780,528"],
+            ["YG Entertainment", "256,627,236", "6", "42,771,206"],
+            ["JYP Entertainment", "196,666,049", "25", "7,866,641"]
+          ]
+        },
+        "stats": [
+          {"label": "SM Total Followers", "value": "369.2 Million"},
+          {"label": "Big Hit Avg Follows", "value": "42.7 Million"},
+          {"label": "Idols under SM", "value": "39 Idols"}
+        ]
+      },
+      {
+        "pageNumber": 3,
+        "section": "Statistical Summary",
+        "title": "STEP 10 - 12: SYSTEM STATISTICS & DEMOGRAPHICS",
+        "subtitle": "Global SQLite Aggregations on Regionality & Gender Indicators",
+        "text": "Using aggregate math, we compiled overall statistics for the 406 K-pop idols. South Korea dominates geographical representation with 364 idols, while international representation spans Japan, China, USA, and Thailand. Statistical summaries highlight high variance, with followers ranging from 718 up to 93M+.",
+        "code": "-- Global dataset statistics summary\nSELECT COUNT(*) AS total_idols,\n       AVG(followers) AS average_followers,\n       MAX(followers) AS highest_followers,\n       MIN(followers) AS lowest_followers \nFROM kpop_idol_followers;",
+        "conclusion": "Conclusion: This project successfully leveraged SQLite Online to perform robust social media metrics parsing, showcasing how relational queries extract audience intelligence and agency influence summaries.",
+        "stats": [
+          {"label": "Avg Followers", "value": "3.63 Million"},
+          {"label": "Total Idols", "value": "406 Records"},
+          {"label": "Korea Roster", "value": "364 Idols"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dashboard",
+    "title": "Interactive Analytics Dashboard",
+    "subtitle": "Business Intelligence & Audience Storytelling",
+    "description": "Designed an interactive business intelligence dashboard that transforms raw analytical findings into meaningful visual stories using KPIs, charts, and intuitive filtering.",
+    "skills": ["Looker Studio", "Dashboard Design", "Business Intelligence", "Visualization", "Storytelling"],
+    "technologies": ["Looker Studio", "Google Sheets", "KPI Scorecards", "Data Visualizer", "Dynamic Filters"],
+    "thumbnail": "looker_studio_dashboard",
+    "accentColor": "from-pink-500/20 to-rose-500/10",
+    "glowColor": "#ec4899",
+    "projectUrl": "#",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "section": "Dashboard Architecture",
+        "title": "BUSINESS INTELLIGENCE IN ENTERTAINMENT",
+        "subtitle": "Unlocking Actionable Insights Through Multi-Platform KPIs",
+        "text": "This Looker Studio dashboard establishes an interactive analytics experience for the music industry. It aggregates cross-platform streaming counts, artist growth metrics, and country engagement scores into an elegant dark-mode glass panel. Interactive filters allow stakeholders to toggle between Spotify, Apple Music, and YouTube views in real-time.",
+        "stats": [
+          {"label": "BI Platforms", "value": "Looker Studio"},
+          {"label": "Data Source", "value": "Engineered Python Output"},
+          {"label": "UX Paradigm", "value": "Interactive Storytelling"}
+        ]
+      }
+    ]
+  }
+]
