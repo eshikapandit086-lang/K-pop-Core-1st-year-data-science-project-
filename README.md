@@ -1,16 +1,59 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+K-pop-Core — From Data to Stories
 
-# Run and deploy your AI Studio app
+A first-year Data Science journey through K-pop analytics.
 
-This contains everything you need to run your app locally.
+K-pop-Core is an interactive web experience documenting my journey of turning first-year Data Analytics concepts into practical case studies.
 
-View your app in AI Studio: https://ai.studio/apps/6819c09b-ac16-46f9-9351-5669734cca8d
+The project uses K-pop as a familiar context to explore how data can be collected, analysed, connected and presented.
 
-## Run Locally
+What I Explored
 
-**Prerequisites:**  Node.js
+The project brings together different areas of data analytics:
+
+- Excel: Working with data and exploring analytical patterns.
+- Python: Applying programming concepts to data analysis.
+- Graph Theory: Exploring relationships and connections within data.
+- SQL: Working with structured data.
+- Looker Studio: Presenting insights through dashboards and visualisations.
+
+Why K-pop?
+
+I wanted to explore data through a subject I genuinely enjoy. K-pop offered an interesting context to connect audience interests, relationships and analytical thinking.
+
+What This Project Represents
+
+More than a collection of tools, K-pop-Core documents my transition from learning foundational concepts to applying them through practical analytical case studies.
+
+Technology and Tools
+
+- Microsoft Excel
+- Python
+- SQL
+- Graph Theory
+- Looker Studio
+
+Running the Web Experience
+
+Prerequisites
+
+- Node.js
+- npm
+
+Installation
+
+git clone https://github.com/eshikapandit086-lang/K-pop-Core-1st-year-data-science-project-.git
+cd K-pop-Core-1st-year-data-science-project-
+npm install
+
+Start the development server
+
+npm run dev
+
+The project also uses a Gemini API key. Configure "GEMINI_API_KEY" in your local ".env.local" file if required by the application.
+
+Project Status
+
+An interactive learning and portfolio project documenting my first-year Data Science and analytics work.
 
 
 1. Install dependencies:
