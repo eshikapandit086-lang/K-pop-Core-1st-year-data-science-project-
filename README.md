@@ -54,10 +54,3 @@ The project also uses a Gemini API key. Configure "GEMINI_API_KEY" in your local
 Project Status
 
 An interactive learning and portfolio project documenting my first-year Data Science and analytics work.
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
